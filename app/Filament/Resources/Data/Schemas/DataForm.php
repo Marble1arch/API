@@ -20,8 +20,6 @@ class DataForm
                     ->disk('public')
                     ->visibility('public')
                     ->required(),
-                    TextInput::make('price')
-                    ->required(),
             ]);
     }
 }

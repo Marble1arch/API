@@ -16,7 +16,6 @@ return new class extends Migration
             $table->string("picturename");
             $table->binary("img");
             $table->string("description");
-            $table->DECIMAL("price");
             $table->timestamps();
         });
     }
