@@ -1,6 +1,7 @@
-
-    Lejupielādēt visus api failus:
+.    Lejupielādēt visus api failus:
 Step 1 - git clone *github links*
+    Atvērt api mapi:
+Step 2 - cd *mapes nosaukums*
     Lejupielādē composer failus un artisan nākamajiem soļiem: 
 Step 2 - composer install vai composer i
     Izveidot failu, kas atbild par visu datubāzes sasaisti:
